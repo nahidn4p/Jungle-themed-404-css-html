@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 – Lost in the Jungle</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Shadows+Into+Light&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="noise-overlay"></div>
+
+    <div class="scene">
+      <!-- Background Layer -->
+      <div class="layer layer-back">
+        <div class="mountains"></div>
+        <div class="moon"></div>
+        <div class="stars"></div>
+      </div>
+
+      <!-- Middle Layer -->
+      <div class="layer layer-middle">
+        <div class="jungle-canopy">
+          <div class="leaf leaf-left"></div>
+          <div class="leaf leaf-right"></div>
+          <div class="vine vine-left">
+            <div class="vine-rope"></div>
+            <div class="vine-leaves"></div>
+          </div>
+          <div class="vine vine-right">
+            <div class="vine-rope"></div>
+            <div class="vine-leaves"></div>
+          </div>
+        </div>
+        <div class="fireflies">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Front Layer -->
+      <div class="layer layer-front">
+        <div class="ground"></div>
+
+        <main class="content">
+          <!-- Caveman Card -->
+          <section class="caveman-card">
+            <div class="caveman">
+              <div class="cave"></div>
+              <div class="caveman-body">
+                <div class="hair"></div>
+                <div class="face">
+                  <div class="eye eye-left">
+                    <div class="pupil"></div>
+                  </div>
+                  <div class="eye eye-right">
+                    <div class="pupil"></div>
+                  </div>
+                  <div class="nose"></div>
+                  <div class="mouth"></div>
+                  <div class="brows"></div>
+                </div>
+                <div class="torso">
+                  <div class="fur fur-1"></div>
+                  <div class="fur fur-2"></div>
+                </div>
+                <div class="arm arm-left"></div>
+                <div class="arm arm-right">
+                  <div class="club"></div>
+                </div>
+                <div class="legs">
+                  <div class="leg leg-left"></div>
+                  <div class="leg leg-right"></div>
+                </div>
+              </div>
+              <div class="campfire">
+                <div class="logs"></div>
+                <div class="flame flame-1"></div>
+                <div class="flame flame-2"></div>
+                <div class="flame flame-3"></div>
+                <div class="sparks">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Text Card -->
+          <section class="text-card">
+            <h1 class="title">
+              <span class="digits">4</span>
+              <span class="digits digits-middle">0</span>
+              <span class="digits">4</span>
+            </h1>
+            <p class="subtitle">Uh-oh! You wandered off the path.</p>
+            <p class="description">
+              Our friendly caveman can&apos;t find this page in the jungle.
+              Maybe the link is ancient, or the path is overgrown.
+            </p>
+
+            <div class="actions">
+              <a href="/" class="button primary">
+                <span class="button-text">Back to safety</span>
+                <span class="button-icon">🏕️</span>
+              </a>
+              <button class="button ghost" id="torch-toggle" type="button">
+                <span class="button-text" id="torch-text">Toggle jungle torch</span>
+                <span class="button-icon" id="torch-icon">🔥</span>
+              </button>
+            </div>
+
+            <p class="hint">
+              Move your mouse or tilt your phone – the jungle reacts to you.
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
